@@ -1,51 +1,62 @@
-# React Student Management System — Debugging Assessment
+# Student Management System
 
-## Time limit
-60 minutes
+A simple Student Management System built using React.js. This project helps manage student records through an interactive and user-friendly interface.
 
-## Setup
-1. Extract the ZIP.
-2. Open the project folder in VS Code.
-3. Run `npm install`.
-4. Run `npm run dev`.
-5. Open the local URL shown by Vite.
+## Features
 
-## Your task
-The project is intentionally incomplete and contains multiple bugs. Debug the existing code. Do not replace the entire application with a fresh implementation.
-
-### Required functionality
-- Add a student with name, email and course.
-- Display all students.
-- Edit an existing student and save changes.
-- Delete a student.
+- Add new students with name, email and course.
+- View all student records.
+- Edit existing student details.
+- Delete student records.
 - Search students by name or email.
-- Filter students by course.
-- Validate required fields and email format.
-- Prevent duplicate email addresses.
-- Show an empty state when no records match.
-- Update the total student count.
-- Persist records in localStorage and restore them after refresh.
-- Make sure cancel-edit and form-reset behaviour work correctly.
+- Filter students based on their course.
+- Validate form fields and email addresses.
+- Prevent duplicate email entries.
+- Display a message when no students are found.
+- Store student records in localStorage.
+- Restore student data after refreshing the page.
 
-### Rules
-- AI tools are allowed (ChatGPT, Claude, Gemini, Cursor).
-- You must understand and test every AI-suggested change.
-- Do not ask AI to rewrite the complete project.
-- Be ready to explain the root cause of the bugs you fixed.
-- Keep the existing component-based structure unless a change is necessary.
+## Technologies Used
 
-## Submission
-Submit the corrected project folder or repository. Be prepared to demonstrate create, read, update, delete, search, filter and persistence.
+- React.js
+- JavaScript
+- HTML
+- CSS
+- Vite
+- Browser localStorage
 
-## Evaluation
-- Error identification and debugging: 15
-- CRUD: 25
-- React state, hooks and component communication: 20
-- Search, filter and validation: 15
-- localStorage: 10
-- Testing and working functionality: 10
-- Explanation of AI-assisted fixes: 5
+## Installation and Setup
 
-Total: 100 marks.
+1. Clone the repository:
 
-**Note:** The source code intentionally contains defects. This README describes expected behaviour, not the location or answers to the bugs.
+   ```bash
+   git clone YOUR_REPOSITORY_URL
+   ```
+
+2. Open the project folder:
+
+   ```bash
+   cd student-management-system
+   ```
+
+3. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+4. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+5. Open the local URL displayed in the terminal.
+
+## Project Purpose
+
+This project helped me practise React concepts such as components, props, state management, hooks, form handling, CRUD operations and localStorage.
+
+## Author
+
+Developed as a React.js learning and practice project.
